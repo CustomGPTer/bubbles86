@@ -1,9 +1,7 @@
-**First release.**
-
-- Classic: 100 arcade rounds with lives, chains, food, T-O-R-U-S extra lives and the Gloom when you take too long, plus a 100-round Second Quest.
-- Campaign: 20 underwater worlds, 500 rounds, 10 bosses, stars, a story and two endings.
-- Special bubbles (water, fire, lightning, ice, wind, bomb, gravity) that merge into combos, and modern power-ups.
-- Tower, Daily and Weekly rounds, Time Attack, Boss Rush, Wi-Fi co-op and Versus, and a level editor with share codes.
-- 2 heroes, 12 colours, 7 bubble styles, trails and pop effects, 49 awards, a collection book and a jukebox.
-
-Android 10 or later. No adverts, no tracking, nothing to buy.
+- Every round can now be finished: caught enemies always float to a spot you can reach, and screens that came out almost empty now have their ledges.
+- Second Quest screens are checked again after mirroring, and the second player always has floor to start on.
+- Versus: matches now finish properly (the loser of a round was starting the next one already out).
+- Bosses rebalanced so each fight lasts one to two minutes. The Magma Eel can be hit anywhere on its body, the Storm Ray and Clockwork Kraken fly lower, and a beaten boss's giant bubble settles in the middle of the screen.
+- Computer players (the title-screen demo and Versus) now find their way between ledges.
+- The level editor's Check warns when the nest is out of reach.
+- Damaged saved settings no longer stop the game from starting.
