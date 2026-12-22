@@ -1,11 +1,12 @@
-Bug-fix update from a full second check of every screen and button.
+Bubbles '86 1.0.3
 
-- Fixed a crash when opening the pause menu during a round.
-- Wi-Fi play: a friend can leave and rejoin without the new connection dropping, and a friend on an older version now sees the update message instead of a vague connection error.
-- Hosting a Wi-Fi game on a network that won't allow it now shows a clear message instead of failing quietly.
-- Music jukebox no longer gives away the final boss and ending tracks before you reach them.
-- Tower: the Start from floor choices are no longer hidden off the bottom of the panel.
-- Editor: messages now show under the tools where you can see them; a level whose nest is out of reach is fixed or flagged; home-made levels with no floor or buried start points no longer cause problems.
-- Story pictures: the first tap finishes the words if they're still typing.
+- Co-op needs 1.0.3 on both phones, so update both before you play together.
+- Classic and Tower co-op runs no longer touch your solo saves, and guests always move on to the next stage, retry or rematch.
+- Heroes are protected while they collect food after clearing a round, and Restart Round puts back each player's score, lives and equipment.
+- Time Attack really has unlimited lives, Play Again after Second Quest starts at round 1, and daily streaks count wins and losses.
+- The Campaign escape star depends only on escapes, and boss beams wait for their warning to finish.
+- Colour-blind mode adds distinct bubble colours, expiry symbols and dashed beam warnings.
+- Level editor: big levels share properly, damaged slots are labelled, and every save is checked.
+- Fixed controls can't overlap, and menus fit narrow screens.
 
 Installs over the earlier version and keeps everything.
